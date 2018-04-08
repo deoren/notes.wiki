@@ -1,4 +1,3 @@
-# Graylog
 
 ## Indexing
 
