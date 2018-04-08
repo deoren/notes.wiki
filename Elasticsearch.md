@@ -1,0 +1,1 @@
+Stub page for Elasticsearch notes.
